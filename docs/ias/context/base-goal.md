@@ -10,5 +10,5 @@ Examples:
 
 ## Goal
 
-TODO
+View a clean, modern welcome screen with an interactive but non-functional button.
 
