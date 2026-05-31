@@ -4,9 +4,9 @@ Update this file at the start of any substantial run. It is the shared “world 
 
 ## Status
 
-- production: TODO
+- production: false
 - deployed_version_ref: n/a
-- engagement_type: greenfield
+- engagement_type: brownfield
 - execution_mode: local-runtime-first (record any temporary framework-specific command path in notes)
 
 ## Research tools (optional)
